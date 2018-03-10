@@ -3,8 +3,8 @@
 ### [Basic Concepts](Basic-Concepts)
 
 ### Smoke Test Cases:
-* [New Version Installation](wiki/Installation)
-* [Wizard](wiki/Wizard)
+* [New Version Installation](Installation)
+* [Wizard](Wizard)
 * [Connect](wiki/Connect)
 * [Cameras](wiki/Cameras)
 * [VMS](wiki/VMS)
