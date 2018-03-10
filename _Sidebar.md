@@ -1,6 +1,6 @@
-### [Wiki Maintenance](./wiki/Wiki-Maintenance)
+### [Wiki Maintenance](/wiki/Wiki-Maintenance)
 
-### [Basic Concepts](./wiki/Basic-Concepts)
+### [Basic Concepts](/wiki/Basic-Concepts)
 
 ### Smoke Test Cases:
 * [New Version Installation](wiki/Installation)
