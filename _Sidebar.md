@@ -1,2 +1,2 @@
 mylist:
-* [Smoke Test] (wiki/Smoke Test)
+* [SmokeTest](wiki/Smoke-Test)
