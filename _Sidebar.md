@@ -1,5 +1,1 @@
-channels:
-  - name: '#mychannel'
-    password: ''
-  - name: '#myprivatechannel'
-    password: 'mypassword'
+twobytwotable: [ ['a1', 'a2'], ['b1', 'b2'] ]
