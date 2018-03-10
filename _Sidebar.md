@@ -23,7 +23,8 @@
 * [How-To Page](wiki/How-to-Page)
 
 ### Call Home Test Cases:
-* [VMS](wiki/VMS)
-* [VMS](wiki/VMS)
-* [VMS](wiki/VMS)
-* [VMS](wiki/VMS)
+* [Call Home Solink](wiki/Call-Home-Solink)
+* [Call Home Cloud](wiki/Call-Home-Cloud)
+* [Resellers](wiki/Resellers)
+* [Customers](wiki/Customers)
+* [Devices](wiki/Devices)
