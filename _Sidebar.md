@@ -1,4 +1,4 @@
-### Smoke Test:
+### Smoke Test Cases:
 * [New Version Installation](wiki/Installation)
 * [Wizard](wiki/Wizard)
 * [Connect](wiki/Connect)
@@ -11,5 +11,19 @@
 * [Video Discovery](wiki/Video-Discovery)
 * [Push to Cloud](wiki/Push-to-Cloud)
 * [Share via Cloud](wiki/Share-via-cloud)
-### Smoke Test:
+* [Login](wiki/Login)
+
+### Video Discovery Test Cases:
+* [Login Page](wiki/Login-Page)
+* [Videos Page](wiki/Videos-Page)
+* [Events Page](wiki/Events-Page)
+* [Video Player](wiki/Video-Player)
+* [Share via Cloud](wiki/Share-via-cloud)
+* [Settings Page](wiki/Settings-Page)
+* [How-To Page](wiki/How-to-Page)
+
+### Call Home Test Cases:
+* [VMS](wiki/VMS)
+* [VMS](wiki/VMS)
+* [VMS](wiki/VMS)
 * [VMS](wiki/VMS)
