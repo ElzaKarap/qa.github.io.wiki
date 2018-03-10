@@ -1,2 +1,2 @@
-## [Sidebar](www.officepro.am)
+[Sidebar](www.officepro.am)
 [SubSidebar](www.officepro.am)
