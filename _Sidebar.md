@@ -10,3 +10,6 @@
 * [Call Home](wiki/Call-Home)
 * [Video Discovery](wiki/Video-Discovery)
 * [Push to Cloud](wiki/Push-to-Cloud)
+* [Share via Cloud](wiki/Share-via-cloud)
+### Smoke Test:
+* [VMS](wiki/VMS)
