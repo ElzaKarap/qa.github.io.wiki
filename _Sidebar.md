@@ -1,2 +1,12 @@
 Smoke Test:
-* [SmokeTest](wiki/Smoke-Test)
+* [New Version Installation](wiki/Installation)
+* [Wizard](wiki/Wizard)
+* [Connect](wiki/Connect)
+* [Cameras](wiki/Cameras)
+* [VMS](wiki/VMS)
+* [Listener](wiki/Listener)
+* [CheckIn](wiki/CheckIn)
+* [Live Monitor](wiki/Live-Monitor)
+* [Call Home](wiki/Call-Home)
+* [Video Discovery](wiki/Video-Discovery)
+* [Push to Cloud](wiki/Push-to-Cloud)
