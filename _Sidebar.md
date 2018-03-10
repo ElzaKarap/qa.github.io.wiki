@@ -1,4 +1,4 @@
-### [Basic Concepts of the Wiki](wiki/Wiki)
+### [Basic Concepts](wiki/Basic-Concepts-of-the-Wiki)
 ### Smoke Test Cases:
 * [New Version Installation](wiki/Installation)
 * [Wizard](wiki/Wizard)
