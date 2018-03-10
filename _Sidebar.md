@@ -1,5 +1,5 @@
 - menu: Home
-  href: "www.officepro.am"
+  url: /news/
 
 - title: "News"
   href: "/news/"
