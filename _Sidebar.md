@@ -1,13 +1,5 @@
-- menu: Home
-  url: /news/
-
-- title: "News"
-  href: "/news/"
-
-- title: "Snippets"
-  subcategories:
-    - subtitle: "Example1"
-      subhref: "#"
-    - subtitle: "Example2"
-      subhref: "#"
- 
+channels:
+  - name: '#mychannel'
+    password: ''
+  - name: '#myprivatechannel'
+    password: 'mypassword'
