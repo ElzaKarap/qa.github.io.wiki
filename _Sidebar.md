@@ -17,8 +17,8 @@
 [techdocss]: https://github.com/myproject/wiki/Technical-documentation
 [usermanuals]: https://github.com/myproject/wiki/User-manual
 
- <ul class="dropdown-menu">
-    <li><a class="dropdown-item" href="#">Edit</a></li>
-    <li class="dropdown-divider></li>
-    <li><a class="dropdown-item" href="#">Save</a></li>
-</ul>
+ <li><a class="dropdown-item" href="#1">Action</a></li>
+					<li><a class="dropdown-item" href="#1">Another action</a></li>
+					<li><a class="dropdown-item" href="#1">Something else here</a></li>
+				<li class="dropdown-divider"></li>
+					<li><a class="dropdown-item" href="#1">Separated link</a></li>
