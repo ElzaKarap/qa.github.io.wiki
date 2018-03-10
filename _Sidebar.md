@@ -1,4 +1,3 @@
-- a1
-  - a2
-- b1
-  - b2
+mylist
+- item 1
+- item 2
