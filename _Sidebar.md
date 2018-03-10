@@ -1,3 +1,2 @@
 mylist:
-- item 1
-- item 2
+* [Smoke Test](#)
