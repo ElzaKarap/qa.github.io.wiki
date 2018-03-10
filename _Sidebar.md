@@ -1,4 +1,4 @@
-**Smoke Test:**
+### Smoke Test:
 * [New Version Installation](wiki/Installation)
 * [Wizard](wiki/Wizard)
 * [Connect](wiki/Connect)
