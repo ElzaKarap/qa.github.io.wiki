@@ -1,6 +1,15 @@
 # Test Cases
+| CheckID   |  Tested Feature   |
+|----|-----|
+|SMK_QNAP_1|[New Version Installation](#1---New-Version-Installation)
+|SMK_QNAP_2|[CPU Usage](#CPU-Usage)
+|SMK_LIVEM_1|[Adding Camera](#Adding-Camera) 
+|* [Adding Listener](#Adding-Listener) 
+|* [CPU Usage](#CPU-Usage) 
+|* [CPU Usage](#CPU-Usage) 
+|* [CPU Usage](#CPU-Usage) 
+|* [CPU Usage](#CPU-Usage) 
 
-[CPU Usage](#4---CPU-Usage) 
 
 ### Test Case: QNAP Installation package check
 |            |                              |
